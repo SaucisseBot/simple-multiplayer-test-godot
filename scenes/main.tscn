@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cynif4h1q5gmv"]
+
+[ext_resource type="PackedScene" uid="uid://c6mgq35wph5nu" path="res://scenes/world/world.tscn" id="1_o5qli"]
+[ext_resource type="PackedScene" uid="uid://5c6jc34jdj0c" path="res://scenes/network_manager.tscn" id="1_sugp2"]
+[ext_resource type="Script" uid="uid://dapv5vq0gvhyg" path="res://scripts/gamestate/GameState.cs" id="2_jyhfs"]
+
+[node name="Main" type="Node3D" unique_id=1149004242]
+
+[node name="NetworkManager" parent="." unique_id=937199933 instance=ExtResource("1_sugp2")]
+
+[node name="GameState" type="Node" parent="." unique_id=1310865872]
+script = ExtResource("2_jyhfs")
+
+[node name="World" parent="." unique_id=179278725 instance=ExtResource("1_o5qli")]

@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cfoshkbgbos1q"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_vm7jr"]
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_he6x3"]
+data = PackedVector3Array(1, 0, 1, -1, 0, 1, 1, 0, -1, -1, 0, 1, -1, 0, -1, 1, 0, -1)
+
+[node name="Map" type="Node3D" unique_id=439545408]
+
+[node name="Ground" type="StaticBody3D" parent="." unique_id=799273387]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Ground" unique_id=767277542]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 0, 0, 0)
+mesh = SubResource("PlaneMesh_vm7jr")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Ground" unique_id=1116685902]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 0, 0, 0)
+shape = SubResource("ConcavePolygonShape3D_he6x3")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=704377425]
+transform = Transform3D(0.78493476, -0.34287205, 0.51605844, -0.13535094, 0.71790785, 0.6828533, -0.60461366, -0.6058442, 0.5171027, 0, 0, 0)
